@@ -1,0 +1,54 @@
+## Interface: 16001, 120100
+## Title: TinuQuest
+## Notes: Quest leveling guide for every class, Horde and Alliance (1-60)
+## Notes-trTR: Her sınıf için görev ve seviye rehberi, Horde ve Alliance (1-60). /tq
+## Author: Tinu
+## IconTexture: Interface\AddOns\PalaRota\media\icons\emblem.png
+## Version: 2.2.2
+## X-Website: https://wowforeverprogress.com
+## X-License: GPL-3.0
+## X-Credits: Quest data derived from QuestieDB (GPL-3.0)
+## OptionalDeps: ForeverLevelingBiS
+## SavedVariables: PalaRota2DB
+## SavedVariablesPerCharacter: PalaRota2Char
+
+Locales\Locale.lua
+Locales\enUS.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\frFR.lua
+Locales\itIT.lua
+Locales\trTR.lua
+Core.lua
+Data\DB.lua
+Data\Class.lua
+Data\T05.lua
+Data\Pala60.lua
+Data\Reveal.lua
+Data\Weights.lua
+Core\Zones.lua
+Core\QuestLog.lua
+Core\Engine.lua
+Core\Gear.lua
+UI\Theme.lua
+UI\Media.lua
+UI\Anim.lua
+UI\Widgets.lua
+UI\Frame.lua
+UI\NowCard.lua
+UI\QuestRows.lua
+UI\Tracker.lua
+UI\Arrow.lua
+UI\MapOverlay.lua
+UI\Reveal.lua
+UI\Journal.lua
+UI\Moments.lua
+UI\Reward.lua
+UI\Offer.lua
+UI\Guides.lua
+UI\Settings.lua
+UI\ItemButtons.lua
+Core\Live.lua
+Demo.lua
+# TinuMap ikinci ekran koprusu (Log/Live okur; TinuMap Kur.ps1 ile ayni satir)
+YanEkran.lua
